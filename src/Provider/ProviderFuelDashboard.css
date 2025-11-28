@@ -1,0 +1,334 @@
+/* =========================================================
+   FUEL DASHBOARD STYLE — PREMIUM MINIMAL LOOK (Garage Copy)
+   ========================================================= */
+
+.provider-fuel-upgraded {
+  --bg: #f6f7fb;
+  --white: #ffffff;
+  --primary: #1e88e5;
+  --primary-hover: #1565c0;
+  --text: #1e1e1e;
+  --muted: #6f6f6f;
+  --border: #e3e6eb;
+  --card-bg: #ffffff;
+  --radius: 14px;
+  --shadow: 0px 3px 9px rgba(0, 0, 0, 0.05);
+
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  padding: 22px;
+  min-height: 100vh;
+  color: var(--text);
+}
+
+/* Smooth animation */
+.has-anim * {
+  transition: 0.25s ease;
+}
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.pf-top {
+  background: var(--card-bg);
+  padding: 20px 26px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: var(--shadow);
+}
+
+.pf-left .pf-title {
+  font-size: 22px;
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+
+.pf-left .pf-sub {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.pf-controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+/* =========================================================
+   SEARCH INPUT + SELECT
+   ========================================================= */
+
+.search-input,
+.select {
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #f2f4f8;
+  border: 1px solid var(--border);
+  font-size: 14px;
+}
+
+.search-input:focus,
+.select:focus {
+  outline: 2px solid var(--primary);
+  background: #fff;
+}
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.btn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn.small {
+  padding: 8px 13px;
+}
+
+.btn.danger {
+  background: #e53935;
+  color: white;
+}
+
+.btn.outline {
+  background: transparent;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+}
+
+.btn.outline:hover {
+  background: var(--primary);
+  color: white;
+}
+
+.logout {
+  background: #ef5350;
+  color: white;
+}
+
+.settings-btn {
+  background: transparent;
+}
+
+/* =========================================================
+   BADGES
+   ========================================================= */
+
+.badges {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.badge {
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.badge.pending { background: #ffb74d; }
+.badge.ongoing { background: #64b5f6; }
+.badge.done { background: #81c784; }
+
+/* =========================================================
+   TOP CARDS
+   ========================================================= */
+
+.top-row {
+  margin: 25px 0;
+  display: flex;
+  gap: 22px;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  padding: 22px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.earnings-amount {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 6px 0;
+}
+
+/* =========================================================
+   THREE-COLUMN LAYOUT
+   ========================================================= */
+
+.pf-main {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+/* =========================================================
+   REQUEST SECTIONS
+   ========================================================= */
+
+.section-col {
+  background: var(--white);
+  border: 1px solid var(--border);
+  padding: 18px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.section-title {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* =========================================================
+   REQUEST CARDS
+   ========================================================= */
+
+.req-card {
+  background: #fff;
+  border: 1px solid #ebedf2;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  transition: 0.2s ease;
+}
+
+.req-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--primary);
+}
+
+.req-card.completed {
+  background: #f1f8f2;
+  border-color: #d4e8d4;
+}
+
+.req-issue {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.req-meta {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.req-small {
+  font-size: 13px;
+  color: #999;
+}
+
+/* =========================================================
+   RIGHT SIDE OF CARD
+   ========================================================= */
+
+.req-right {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.small-muted {
+  font-size: 12px;
+  color: #8c8c8c;
+}
+
+/* =========================================================
+   TOAST NOTIFICATION
+   ========================================================= */
+
+.pf-toast {
+  position: fixed;
+  top: 20px;
+  right: 24px;
+  padding: 12px 18px;
+  background: var(--primary);
+  color: white;
+  border-radius: 10px;
+  font-weight: 600;
+  animation: slideDown 0.35s ease;
+  box-shadow: var(--shadow);
+}
+
+.toast-success {
+  background: #43a047;
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-12px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* =========================================================
+   MODAL
+   ========================================================= */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: grid;
+  place-items: center;
+}
+
+.modal-card {
+  background: #fff;
+  padding: 28px;
+  border-radius: var(--radius);
+  width: 330px;
+  box-shadow: var(--shadow);
+}
+
+/* =========================================================
+   RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 1100px) {
+  .pf-main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 780px) {
+  .pf-top {
+    flex-direction: column;
+    gap: 14px;
+    text-align: center;
+  }
+
+  .pf-controls {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .pf-main {
+    grid-template-columns: 1fr;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+
+  .req-right {
+    align-items: flex-start;
+    text-align: left;
+  }
+}

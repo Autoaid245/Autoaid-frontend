@@ -1,0 +1,246 @@
+.ambulance-request-root {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.request-card {
+  width: 100%;
+  max-width: 550px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(14px);
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* HEADER */
+.request-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.request-header h1 {
+  font-size: 1.7rem;
+  color: #ff3b3f;
+}
+
+.request-header p {
+  color: #333;
+  font-size: 0.95rem;
+}
+
+/* STEP INDICATOR */
+.step-indicator {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.step-indicator span {
+  width: 28px;
+  height: 28px;
+  background: #ddd;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  color: #555;
+}
+
+.step-indicator .active {
+  background: #ff4d4f;
+  color: #fff;
+}
+
+/* FORM SECTIONS */
+.section label {
+  font-weight: 600;
+  margin-top: 10px;
+  display: block;
+}
+
+.section select,
+.section textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+textarea {
+  height: 90px;
+  resize: none;
+}
+
+/* GPS BOX */
+.gps-box {
+  background: #f7faff;
+  border-left: 4px solid #3c7dff;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.gps-error {
+  color: red;
+  margin-bottom: 10px;
+}
+
+.gps-loading {
+  color: #666;
+  font-style: italic;
+}
+
+/* BUTTONS */
+.next-btn,
+.request-btn,
+.actions-row button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.next-btn {
+  background: #ff4d4f;
+  color: white;
+}
+
+.request-btn {
+  background: #ff3b3f;
+  color: white;
+}
+
+.actions-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.actions-row button {
+  background: #f1f1f1;
+}
+
+.actions-row button:hover {
+  background: #ddd;
+}
+.ambulance-request-root {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.request-card {
+  width: 100%;
+  max-width: 450px;
+  background: #ffffffd9;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+/* Step indicator */
+.step-indicator {
+  display: flex;
+  justify-content: center;
+  margin: 15px 0 25px;
+  gap: 15px;
+}
+
+.step-indicator span {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #ccc;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.step-indicator .active {
+  background: #ff4d4f;
+  color: white;
+  border-color: #ff4d4f;
+}
+
+/* Step sections */
+.section {
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+select, textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #bbb;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+button {
+  cursor: pointer;
+}
+
+.next-btn, .request-btn {
+  width: 100%;
+  padding: 12px;
+  background: #ff4d4f;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.next-btn:disabled, .request-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.actions-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.gps-box {
+  padding: 15px;
+  background: #f7f7f7;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.refresh-btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  background: #eee;
+  border: none;
+  margin-bottom: 20px;
+}
+
+.gps-error {
+  color: red;
+  font-weight: bold;
+}
+
+.gps-loading {
+  text-align: center;
+  font-style: italic;
+}

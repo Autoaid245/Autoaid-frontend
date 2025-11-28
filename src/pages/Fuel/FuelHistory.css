@@ -1,0 +1,170 @@
+/* ========================================================= */
+/* ROOT LAYOUT */
+/* ========================================================= */
+.fuel-history-root {
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  color: #fff;
+  animation: fadeIn .3s ease;
+}
+
+/* ========================================================= */
+/* MAIN CARD */
+/* ========================================================= */
+.history-card {
+  width: 100%;
+  max-width: 450px;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 22px;
+  border-radius: 18px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  animation: slideUp .4s ease;
+}
+
+/* BACK BUTTON */
+.back {
+  background: none;
+  border: none;
+  color: #c9d6e5;
+  font-size: 15px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: .2s ease;
+}
+.back:hover {
+  color: #fff;
+}
+
+/* TITLE */
+.history-card h2 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+/* ========================================================= */
+/* LOADING STATE */
+/* ========================================================= */
+.loading-card {
+  background: rgba(255,255,255,0.1);
+  padding: 16px 20px;
+  border-radius: 12px;
+  color: #d9e4ef;
+  font-size: 16px;
+  text-align: center;
+  backdrop-filter: blur(6px);
+}
+
+/* ========================================================= */
+/* EMPTY STATE */
+/* ========================================================= */
+.empty {
+  text-align: center;
+  padding: 20px 0;
+}
+.empty p {
+  margin-bottom: 16px;
+  font-size: 15px;
+  opacity: 0.8;
+}
+
+.primary {
+  background: #1e90ff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 14px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .2s;
+}
+.primary:hover {
+  background: #1877e2;
+}
+
+/* ========================================================= */
+/* HISTORY LIST */
+/* ========================================================= */
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Each history item */
+.history-item {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 16px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(6px);
+  transition: 0.25s ease;
+}
+.history-item:hover {
+  background: rgba(255, 255, 255, 0.22);
+  transform: translateY(-3px);
+}
+
+/* LEFT SECTION */
+.hi-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.hi-type {
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+}
+.hi-qty {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* RIGHT SECTION */
+.hi-right {
+  text-align: right;
+}
+
+.hi-status {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  text-transform: capitalize;
+}
+
+/* VIEW BUTTON */
+.view-btn {
+  background: #14b8a6;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .2s ease;
+}
+.view-btn:hover {
+  background: #0d9488;
+}
+
+/* ========================================================= */
+/* ANIMATIONS */
+/* ========================================================= */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(25px); opacity: 0; }
+  to   { transform: translateY(0); opacity: 1; }
+}

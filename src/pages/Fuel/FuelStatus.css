@@ -1,0 +1,118 @@
+/* ROOT */
+.fuel-status-root {
+  min-height: 100vh;
+  background: #f5f7fa;
+  padding: 28px 18px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* CARD */
+.fuel-status-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 26px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  animation: fadeSlide .35s ease;
+}
+
+/* Back Button */
+.back {
+  background: none;
+  border: none;
+  font-size: 15px;
+  color: #3a4b61;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+/* Title */
+.fuel-status-card h2 {
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+/* STATUS BLOCK */
+.status-box p {
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.status-tag {
+  padding: 4px 10px;
+  border-radius: 10px;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* STATUS COLORS */
+.status-tag.pending { background: #b3b3b3; }
+.status-tag.assigned { background: #1e90ff; }
+.status-tag.on_the_way { background: #ffa500; }
+.status-tag.delivered { background: #28a745; }
+.status-tag.complete { background: #4caf50; }
+
+/* ACTION BUTTONS */
+.actions-row {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+}
+
+.primary {
+  flex: 1;
+  background: #1e90ff;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary:disabled {
+  background: #9bbce6;
+  cursor: not-allowed;
+}
+
+.secondary {
+  flex: 1;
+  background: #f1f3f5;
+  color: #222;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* MAP PREVIEW */
+.map-preview {
+  margin-top: 20px;
+  padding: 14px;
+  background: #f0f4fa;
+  border-radius: 12px;
+  text-align: center;
+  color: #6b7b8c;
+  font-size: 14px;
+}
+
+/* LOADING CARD */
+.loading-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* ANIMATION */
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,195 @@
+/* AdminDashboard.css — Premium Glass Admin */
+
+.admin-preview-root{
+  display:flex;
+  min-height:100vh;
+  background: linear-gradient(180deg, #f6f9ff, #eef6ff);
+}
+
+/* give space for fixed sidebar */
+.admin-dashboard-container{
+  margin-left: 78px; /* if your sidebar is 70px wide */
+  padding: 28px;
+  width: 100%;
+  max-width: calc(100% - 78px);
+}
+
+/* Top row */
+.top-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:12px;
+  margin-bottom:18px;
+}
+
+.page-title h1{
+  margin:0;
+  font-size:22px;
+  color:#0d2446;
+  font-weight:900;
+}
+.subtitle{
+  margin:4px 0 0;
+  color:#6b778d;
+  font-weight:600;
+}
+
+/* top actions */
+.outline-btn{
+  border:1px solid rgba(13,36,70,0.08);
+  background:transparent;
+  padding:10px 12px;
+  border-radius:10px;
+  font-weight:700;
+  color:#0d2446;
+  cursor:pointer;
+}
+
+/* Stats grid */
+.stats-grid{
+  display:grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap:14px;
+  margin-bottom:20px;
+}
+
+.stat-card{
+  padding:18px;
+  border-radius:14px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,255,255,0.95));
+  border:1px solid rgba(10,30,60,0.04);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow: 0 12px 28px rgba(10,30,60,0.04);
+  transition: transform .18s ease, box-shadow .18s ease;
+  cursor:pointer;
+}
+
+.stat-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(10,30,60,0.09);
+}
+
+.stat-left h2{
+  margin:0;
+  font-size:20px;
+  color:#0d2446;
+}
+.stat-left p{
+  margin:6px 0 0;
+  color:#55607a;
+  font-weight:700;
+}
+.stat-right{ font-size:20px; opacity:0.9; }
+
+/* Row 2 layout */
+.row-2{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:14px;
+  margin-bottom:24px;
+}
+
+/* pending card */
+.pending-card, .requests-card{
+  padding:16px;
+  border-radius:12px;
+  background: linear-gradient(180deg,#ffffff,#fbfdff);
+  border:1px solid rgba(10,30,60,0.03);
+  box-shadow: 0 10px 30px rgba(10,30,60,0.03);
+}
+
+.card-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:8px;
+}
+.card-header h3{ margin:0; font-size:16px; color:#0d2446; }
+.link-btn{
+  background:transparent;
+  border:none;
+  color:#1767e0;
+  font-weight:800;
+  cursor:pointer;
+}
+
+/* pending list rows */
+.pending-list, .requests-list{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+.pending-row, .request-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:10px;
+  border-radius:10px;
+  transition: background .12s ease;
+}
+.pending-row:hover, .request-row:hover{
+  background: rgba(23,103,224,0.04);
+}
+
+/* small details */
+.small{ color:#7a8599; font-size:13px; }
+.row-actions{ display:flex; gap:8px; align-items:center; }
+
+/* view button */
+.view-btn{
+  background: linear-gradient(90deg,#0d4fd6,#1767e0);
+  color:white;
+  padding:8px 12px;
+  border-radius:10px;
+  border:none;
+  cursor:pointer;
+  font-weight:800;
+}
+
+/* ghost button used in pending list */
+.ghost-btn{
+  border:1px solid rgba(10,30,60,0.06);
+  background:transparent;
+  padding:8px 10px;
+  border-radius:8px;
+  font-weight:700;
+  cursor:pointer;
+}
+
+/* empty states */
+.empty{
+  padding:20px;
+  border-radius:10px;
+  background: linear-gradient(180deg,#f8fbff,#f3f8ff);
+  color:#6b778d;
+  text-align:center;
+}
+
+/* bottom buttons */
+.admin-menu-buttons{
+  margin-top:8px;
+  display:flex;
+  gap:12px;
+}
+.admin-menu-buttons button{
+  padding:10px 14px;
+  border-radius:10px;
+  border:none;
+  background: #0d4fd6;
+  color:white;
+  font-weight:800;
+  cursor:pointer;
+}
+
+/* responsive */
+@media (max-width:1000px){
+  .stats-grid{ grid-template-columns: repeat(2, 1fr); }
+  .row-2{ grid-template-columns: 1fr; }
+  .admin-dashboard-container{ margin-left:72px; padding:18px; }
+}

@@ -1,0 +1,163 @@
+/* ===========================
+   GLOBAL PAGE LAYOUT
+=========================== */
+.ambulance-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 25px 20px;
+}
+
+/* ===========================
+   BACK BUTTON
+=========================== */
+.back-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.back-button:hover {
+  color: #ff4d4f;
+}
+
+/* ===========================
+   GLASS CARD
+=========================== */
+.glass-card {
+  background: rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 25px 30px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  margin-bottom: 22px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+}
+
+/* ===========================
+   CARD CONTENT (Flex Layout)
+=========================== */
+.balanced-card .card-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: nowrap;
+}
+
+@media (max-width: 600px) {
+  .balanced-card .card-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* ===========================
+   CARD ILLUSTRATION (Icons)
+=========================== */
+.card-illustration img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+/* ===========================
+   TEXT + TITLES
+=========================== */
+.card-text {
+  flex: 1;
+}
+
+.card-text h2 {
+  font-size: 1.45rem;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+/* ===========================
+   LIST INSIDE CARDS
+=========================== */
+.card-text ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+.card-text li {
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  display: flex;
+  gap: 8px;
+}
+
+/* ===========================
+   BUTTON GROUP
+=========================== */
+.btn-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.btn-group button {
+  flex: 1;
+}
+
+/* ===========================
+   BUTTON STYLES
+=========================== */
+.btn-primary,
+.btn-secondary {
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  border: none;
+  transition: background 0.2s ease;
+}
+
+.btn-primary {
+  background: #ff4d4f;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #e04345;
+}
+
+.btn-secondary {
+  background: #f2f2f2;
+  color: #333;
+}
+
+.btn-secondary:hover {
+  background: #d9d9d9;
+}
+
+/* ===========================
+   STATUS BANNER
+=========================== */
+.status-banner {
+  margin-top: 18px;
+  padding: 13px 20px;
+  text-align: center;
+  background: #fff4e5;
+  border-radius: 10px;
+  font-weight: bold;
+  color: #ff6600;
+  border: 1px solid #ffe2c2;
+}
